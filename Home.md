@@ -1,0 +1,1 @@
+Welcome to the .github Wiki! This serves as a wiki for all repositories stored within this organization, and some info about how the things work. It'll also contain descriptions of methods used to create projects, and if you add a repository, consider adding a wiki page about it!
